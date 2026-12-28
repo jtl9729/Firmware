@@ -1,5 +1,5 @@
 
-cd C:\Github\BrandcoConnected\Firmware
+cd C:\Github\Firmware
 
 
 
@@ -20,4 +20,4 @@ arduino-cli.exe upload -p COM18 -v --fqbn adafruit:samd:adafruit_feather_m0 --in
 
 
 Pressure OG
-arduino-cli.exe upload -p COM28 --fqbn adafruit:samd:adafruit_feather_m0 --input-file C:\Github\BrandcoConnected\Firmware\PSI_Pcb2-3_fw2-7.bin
+arduino-cli.exe upload -p COM14 --fqbn adafruit:samd:adafruit_feather_m0 --input-file C:\Github\Firmware\pressure_sender\PSI_fw_2-9_pcb_2-0.bin

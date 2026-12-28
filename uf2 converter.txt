@@ -11,7 +11,7 @@ python uf2conv.py display/RD3_fw3-4_pcb3-0.bin --convert --output display/RD3_fw
 python uf2conv.py mini/Mini3_fw3-1_pcb1-5.bin --convert --output mini/Mini3_fw3-1_pcb1-5.uf2
 
 # Pump
-python uf2conv.py pump/PumpSender_v3.ino.metro_m0.bin --convert --output pump/Pump_v3-0.uf2
+python uf2conv.py pump/Pump3-1.ino.bin --convert --output pump/Pump3-1.uf2
 
 # Stream
 python uf2conv.py stream/StreamSender_v3.ino.metro_m0.bin --convert --output stream/Stream_v3-0.uf2
